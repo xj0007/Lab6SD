@@ -68,7 +68,7 @@ src/main/resources/
 ### 2. รันโปรเจกต์ (PowerShell)
 
 ```powershell
-.\mvnw.cmd spring-boot:run
+.mvn spring-boot:run
 ```
 
 ### 3. เข้าใช้งาน
