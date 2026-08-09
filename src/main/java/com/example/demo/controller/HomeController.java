@@ -18,8 +18,8 @@ public class HomeController {
 
     @GetMapping("/about")
     public String about(Model model) {
-        model.addAttribute("intro", "สวัสดีครับ ผมชื่อ จิรภัทร สีสาร รหัสนักศึกษา 673380574-5 " +
-                "กำลังศึกษาในสาขา Software Engineering วิชา Principles of Software Design");
+        model.addAttribute("intro", "สวัสดีค่ะ ดิฉันชื่อ จิรภัทร สีสาร รหัสนักศึกษา 673380574-5 " +
+                "กำลังศึกษาในสาขา Computer Science(CS/KKU() วิชา Principles of Software Design");
         return "about";
     }
 }
